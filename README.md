@@ -1,2 +1,2 @@
-# inertia-essentials
+# livewire-essentials
 Learning essentials
